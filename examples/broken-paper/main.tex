@@ -1,0 +1,19 @@
+\documentclass{article}
+\usepackage{graphicx}
+\begin{document}
+\title{A Study of Something}\maketitle
+
+\section{Results}
+Our method reaches 0.82 macro-F1, improving over the baseline by 0.14.
+% [evidence] results/exp1.json -> metrics.f1_macro = 0.8234
+Latency drops to 12.50 ms on average.
+
+\begin{figure}\includegraphics[width=\linewidth]{fig_main}
+\caption{Main result.}\label{fig:main}\end{figure}
+
+\begin{figure}\includegraphics[width=\linewidth]{fig_orphan}
+\caption{Never mentioned.}\label{fig:orphan}\end{figure}
+
+As shown in Figure~\ref{fig:main}, the effect is clear \cite{vaswani2017attention,ghost2023fake}.
+\bibliographystyle{plain}\bibliography{references}
+\end{document}

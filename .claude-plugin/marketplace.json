@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "paper-machine",
+  "description": "Agent skills for writing research papers that survive being read closely",
+  "owner": {
+    "name": "Jihao Xin",
+    "url": "https://github.com/JihaoXin"
+  },
+  "plugins": [
+    {
+      "name": "paper-machine",
+      "source": "./",
+      "description": "Skills distilled from running an autonomous paper pipeline in production: citation verification that refuses to invent references, numbers that must trace to result files, figures that survive a vision check, page fitting for venue limits, and a delivery contract that blocks a broken paper from shipping.",
+      "author": { "name": "Jihao Xin" },
+      "keywords": ["research", "paper", "latex", "citations", "ai-scientist", "writing"]
+    }
+  ]
+}

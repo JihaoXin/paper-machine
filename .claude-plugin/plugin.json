@@ -1,0 +1,11 @@
+{
+  "name": "paper-machine",
+  "description": "Turn your coding agent into a research-paper machine. Skills distilled from 45 papers written end-to-end by autonomous agents for real users: citation verification that refuses to invent references, numbers that must trace to result files, figures that survive a vision check, page fitting for venue limits, and a delivery contract that blocks a paper from shipping broken.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jihao Xin",
+    "url": "https://github.com/JihaoXin"
+  },
+  "homepage": "https://github.com/JihaoXin/paper-machine",
+  "keywords": ["research", "paper", "latex", "citations", "ai-scientist", "agent-skills"]
+}
