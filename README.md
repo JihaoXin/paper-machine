@@ -113,6 +113,30 @@ point, an agent preferred to invent.
 
 ---
 
+## Related projects
+
+[**ARIS**](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
+is a full autonomous-research harness with a much larger skill library,
+cross-model review loops, and MCP integrations. If you want a system to run
+research for you, start there. Notably it verifies paper existence at
+*search* time, before a fabricated reference can propagate, which is a
+better place to catch it than after drafting.
+
+paper-machine is smaller on purpose and solves a different part of the
+problem. It is a set of guardrails you drop into whatever agent you already
+use, plus a deterministic checker that runs against a **finished** paper:
+`?` markers in the rendered PDF, image bytes that disagree with the file
+extension, figures nothing references, numbers with no evidence tag,
+missing disclosure. Those checks are complementary to search-time
+verification, and they work on papers you did not generate with any
+particular harness.
+
+Also worth reading:
+[**ScientistOne**](https://arxiv.org/abs/2605.26340) for the
+Chain-of-Evidence framing, and
+[**The AI Scientist**](https://github.com/SakanaAI/AI-Scientist) for the
+original end-to-end pipeline.
+
 ## Status and contributions
 
 These skills are extracted from a running system, not proposed from first
